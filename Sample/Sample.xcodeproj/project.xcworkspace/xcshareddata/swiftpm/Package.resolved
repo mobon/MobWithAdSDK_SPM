@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "git@github.com:mobon/MobWithAdSDK_SPM.git",
       "state" : {
-        "revision" : "bc3c09941e50ec434afaf84dbc92e6128d3e210d",
-        "version" : "1.3.24"
+        "revision" : "dc7b0c20467944ba11910be4df92826436b4dbf5",
+        "version" : "1.3.40"
       }
     }
   ],
