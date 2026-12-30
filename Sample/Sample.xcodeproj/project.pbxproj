@@ -23,6 +23,7 @@
 		BD16D2952E12376D001AEFDC /* UIView+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD16D2932E12376D001AEFDC /* UIView+Extension.swift */; };
 		BD16D2972E12377F001AEFDC /* MediaCodes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD16D2962E12377F001AEFDC /* MediaCodes.swift */; };
 		BD68D3322FD1575500E55A6B /* MobWithADSDK in Frameworks */ = {isa = PBXBuildFile; productRef = BD68D3312FD1575500E55A6B /* MobWithADSDK */; };
+		BDE6F5BA30D8BE38002CFC84 /* MobWithMolocoAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = BDE6F5B930D8BE38002CFC84 /* MobWithMolocoAdapter */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -50,6 +51,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BDE6F5BA30D8BE38002CFC84 /* MobWithMolocoAdapter in Frameworks */,
 				BD68D3322FD1575500E55A6B /* MobWithADSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -166,6 +168,8 @@
 			mainGroup = 6AD5DEFB28DD4EEE00CC6C30;
 			packageReferences = (
 				BD68D3302FD1575500E55A6B /* XCRemoteSwiftPackageReference "MobWithAdSDK_SPM" */,
+				BDE6F5B830D8BE37002CFC84 /* XCRemoteSwiftPackageReference "MobWithMolocoAdapter" */,
+				BD13F28330D8E12C00336F37 /* XCRemoteSwiftPackageReference "MobWithAdMobAdapter_iOS" */,
 			);
 			productRefGroup = 6AD5DF0528DD4EEE00CC6C30 /* Products */;
 			projectDirPath = "";
@@ -459,12 +463,28 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		BD13F28330D8E12C00336F37 /* XCRemoteSwiftPackageReference "MobWithAdMobAdapter_iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mobon/MobWithAdMobAdapter_iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.14.1;
+			};
+		};
 		BD68D3302FD1575500E55A6B /* XCRemoteSwiftPackageReference "MobWithAdSDK_SPM" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "git@github.com:mobon/MobWithAdSDK_SPM.git";
 			requirement = {
 				kind = upToNextMajorVersion;
 				minimumVersion = 1.0.0;
+			};
+		};
+		BDE6F5B830D8BE37002CFC84 /* XCRemoteSwiftPackageReference "MobWithMolocoAdapter" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mobon/MobWithMolocoAdapter";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = 4.13.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
@@ -474,6 +494,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = BD68D3302FD1575500E55A6B /* XCRemoteSwiftPackageReference "MobWithAdSDK_SPM" */;
 			productName = MobWithADSDK;
+		};
+		BDE6F5B930D8BE38002CFC84 /* MobWithMolocoAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BDE6F5B830D8BE37002CFC84 /* XCRemoteSwiftPackageReference "MobWithMolocoAdapter" */;
+			productName = MobWithMolocoAdapter;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

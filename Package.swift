@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MobWithADSDKFramework",
-            url: "https://github.com/mobon/MobWithAdSDK_SPM/releases/download/1.4.0/MobWithADSDKFramework.xcframework.zip",
-            checksum: "f6a6f29eef05956970b9f0af36bc325e7581f34e84a8b6a3717c3e8ce47794de"
+            url: "https://github.com/mobon/MobWithAdSDK_SPM/releases/download/1.4.1/MobWithADSDKFramework.xcframework.zip",
+            checksum: "1a68c7c51671facb0766c574fa15904c86001e70bc33789fb71b9d25f3086367"
         )
     ]
 )
